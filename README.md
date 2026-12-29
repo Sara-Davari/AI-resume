@@ -2,7 +2,7 @@
 
 ResumeLens is a small machine-learning project I built to explore how resume-related information can be used in a classification task.
 
-The idea is straightforward: enter a few structured details about a candidate, and the app uses a Support Vector Classifier (SVC) to predict whether a profile matches the **“shortlisted”** examples in the dataset. I also made a simple Streamlit interface so the model can be tried without having to work directly inside the notebook.
+The idea is straightforward: enter a few structured details about a candidate, and the app uses a Support Vector Classifier (SVC) to predict whether a profile matches the **“shortlisted”** examples in the dataset. I also made a simple Streamlit interface so the model can be used without having to open and run the notebook.
 
 This is a learning project, not a real recruitment product. The prediction only reflects patterns learned from the supplied dataset; it should not be treated as a judgement of someone's ability or suitability for a job.
 
