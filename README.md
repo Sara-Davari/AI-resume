@@ -115,4 +115,4 @@ For those reasons, ResumeLens is intended for experimentation and demonstration 
 
 ---
 
-Thanks for taking a look at the project. Feel free to explore the notebook, run the app, or use it as a starting point for experimenting with other classification models.
+Thank you for taking a look at the project. Feel free to explore the notebook, run the app, or use it as a starting point for experimenting with other classification models.
