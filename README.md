@@ -97,8 +97,7 @@ The trained model file (`resume_screening_model.joblib`) is generated locally th
 
 ## A few limitations worth mentioning
 
-- The model learns from the dataset provided with this project. Its predictions depend on the quality, balance, and representativeness of that data.
-- The dataset's real-world provenance and representativeness have not been independently established here.
+- The model learns from the dataset provided for this project, so the dataset's real-world provenance and representativeness have not been independently established yet.
 - Features such as education, experience, and GitHub activity can reflect unequal access to opportunities and may introduce unfair outcomes.
 - The model has not been tested or validated for recruitment decisions.
 - Please do not enter real applicants' personal or sensitive information.
